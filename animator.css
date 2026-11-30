@@ -181,3 +181,18 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   height: min(100cqw, 100cqh);
 }
 
+
+.workspace { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.toolbar, .controls { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; padding: 12px 18px; background: #1a1a2e; border-bottom: 1px solid #3a3a5e; }
+.toolbar h1 { font: 22px Georgia, serif; }
+.toolbar select { max-width: 240px; padding: 7px; background: #0f0f1e; color: #e8d8b0; border: 1px solid #4a4a8a; border-radius: 4px; }
+.save-note { font-size: 11px; color: #a0b3ad; }
+.controls { border-top: 1px solid #3a3a5e; border-bottom: 0; }
+.control { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 140px; }
+.control input { width: 100%; accent-color: #89ddff; }
+.studio label { display: flex; align-items: center; gap: 8px; }
+.studio input { width: 38px; height: 28px; border: 0; background: transparent; cursor: pointer; }
+.error { position: absolute; bottom: 12px; left: 12px; right: 12px; padding: 12px; max-height: 35%; overflow: auto; white-space: pre-wrap; background: #361c2eee; color: #ffb6c4; border: 1px solid #a84a69; border-radius: 6px; }
+.canvas-area > button { position: absolute; top: 12px; left: 12px; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #89ddff; outline-offset: 3px; }
+@media (max-width: 700px) { .code-col { width: 45%; min-width: 200px; } .toolbar, .controls { gap: 8px; padding: 8px; } .save-note { display: none; } }
